@@ -1,0 +1,15 @@
+# Paths are relative to master/yolov5 when running train.py.
+train: ../images/train2019
+val: ../images/val2019
+nc: 10
+names:
+  - "1_puffed_food"
+  - "2_puffed_food"
+  - "3_puffed_food"
+  - "4_puffed_food"
+  - "5_puffed_food"
+  - "6_puffed_food"
+  - "7_puffed_food"
+  - "8_puffed_food"
+  - "9_puffed_food"
+  - "10_puffed_food"

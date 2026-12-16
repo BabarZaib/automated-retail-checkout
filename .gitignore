@@ -1,0 +1,43 @@
+# Only the public checkout files belong in this repository.
+# Add an exact exception here before staging a new source file.
+*
+
+# Git must be able to traverse these directories.
+!/master/
+!/master/yolov5/
+!/master/yolov5/data/
+!/master/yolov5/models/
+!/master/yolov5/price/
+!/master/yolov5/utils/
+!/master/yolov5/weights/
+
+# Documentation, build files and notebooks
+!/.gitignore
+!/.dockerignore
+!/.gitattributes
+!/README.md
+!/Dockerfile
+!/master/PP_YOLOV5.ipynb
+!/master/Shap_values_for_ObjectDetection.ipynb
+
+# Detector, API, training code and one retail checkpoint
+!/master/yolov5/LICENSE
+!/master/yolov5/data/hyp.finetune.yaml
+!/master/yolov5/data/rpc.yaml
+!/master/yolov5/detect.py
+!/master/yolov5/main.py
+!/master/yolov5/models/__init__.py
+!/master/yolov5/models/common.py
+!/master/yolov5/models/experimental.py
+!/master/yolov5/models/yolo.py
+!/master/yolov5/models/yolov5l.yaml
+!/master/yolov5/price/price.csv
+!/master/yolov5/requirements.txt
+!/master/yolov5/test.py
+!/master/yolov5/train.py
+!/master/yolov5/utils/__init__.py
+!/master/yolov5/utils/datasets.py
+!/master/yolov5/utils/general.py
+!/master/yolov5/utils/google_utils.py
+!/master/yolov5/utils/torch_utils.py
+!/master/yolov5/weights/best_yolo5l_clothing.pt

@@ -1,0 +1,19 @@
+# Send only the checkout runtime to the Docker builder.
+**
+!.dockerignore
+!Dockerfile
+!master/yolov5/LICENSE
+!master/yolov5/detect.py
+!master/yolov5/main.py
+!master/yolov5/models/__init__.py
+!master/yolov5/models/common.py
+!master/yolov5/models/experimental.py
+!master/yolov5/models/yolo.py
+!master/yolov5/price/price.csv
+!master/yolov5/requirements.txt
+!master/yolov5/utils/__init__.py
+!master/yolov5/utils/datasets.py
+!master/yolov5/utils/general.py
+!master/yolov5/utils/google_utils.py
+!master/yolov5/utils/torch_utils.py
+!master/yolov5/weights/best_yolo5l_clothing.pt
